@@ -99,7 +99,7 @@ class SMTP
      */
     protected $resultStack = array();
 
-    public function __construct(LoggerInterface $logger=null)
+    public function __construct(?LoggerInterface $logger=null)
     {
         $this->logger = $logger;
     }
